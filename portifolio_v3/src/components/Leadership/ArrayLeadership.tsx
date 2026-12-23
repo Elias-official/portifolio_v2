@@ -6,7 +6,7 @@ export const experiences = [
     title: "CyberDeck",
     role: "Staff Coordenador",
     description:
-      "Coordenação da equipe de staff, organização de processos internos, suporte aos membros e acompanhamento das atividades da comunidade.",
+      "Coordenação da equipe de staff, organização de processos internos, suporte aos membros e acompanhamento das atividades da comunidade. (Não faço mais parte da equipe de staff, mas continuo como membro ativo da comunidade.)",
     image: cyberdeckImage,
     skills: [
       "Liderança",
@@ -18,16 +18,18 @@ export const experiences = [
   },
   {
     title: "Midgard RP",
-    role: "Ajudante",
+    role: "Moderador",
     description:
-      "Atuação no suporte e orientação dos membros da comunidade, auxiliando jogadores, colaborando com a equipe de Moderadores e encaminhando situações que necessitam de suporte adicional.",
+      "Atuo como moderador, atendendo tickets da comunidade e ajudando os jogadores com informações e orientações dentro do Minecraft.",
     image: midgardImage,
     skills: [
+      "Moderação",
+      "Atendimento de tickets",
+      "Suporte in-game",
       "Comunicação",
       "Resolução de problemas",
-      "Trabalho em equipe",
       "Suporte à comunidade"
     ],
-    link: "https://discord.gg/4vxAHsK9GM"
+    link: "https://discord.com/invite/midgardrp"
   }
 ];

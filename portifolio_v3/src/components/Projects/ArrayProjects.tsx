@@ -4,7 +4,8 @@ import hashGeneratorImage from './assets/hash.png'
 import imparOuParImage from './assets/par.png'
 import radarCulturalImage from './assets/radar-cultural.png'
 import AlunoProjeto from './assets/AlunoProjeto.png'
-import Projeto2 from './assets/Projeto2.png'
+import Projeto2 from './assets/projeto2.png'
+import bibliotecaImage from './assets/biblioteca.png'
 
 export const projects = [
   {
@@ -85,15 +86,25 @@ export const projects = [
   },
   
   {
-    title: "Sistema de Menu de cinema",
+    title: "Sistema de Menu de Cinema",
     description:
-      "Este outro projeto acadêmico em Java permite o usuário visualizar os assentos disponíveis, fazer reservas e cancelar reservas existentes por meio de um menu interativo no terminal. Utilizando conceitos de POO, Matriz e Arraylist.",
+      "Projeto acadêmico em Java com menu interativo no terminal para consultar assentos disponíveis, reservar lugares e cancelar reservas. Trabalha conceitos de orientação a objetos, matrizes e listas.",
     github: "https://github.com/Elias-official/Sistema-de-Menu-de-Cinema-Matriz-Arraylist",
     demo: "",
     image: Projeto2,
     languages: ["Java"],
-    technologies: ["Java", "POO", "Matriz", "ArrayList"]
+    technologies: ["Java", "POO", "Matriz", "ArrayList"],
+  },
+
+  {
+    title: "Sistema de Gestão de Biblioteca",
+    description:
+      "Sistema em Java para gestão de biblioteca, com controle de empréstimos, usuários e datas de devolução.",
+    github: "https://github.com/Elias-official/Sistema-de-Gestao-de-Biblioteca",
+    demo: "",
+    image: bibliotecaImage,
+    languages: ["Java"],
+    technologies: ["Java", "POO", "Gestão de empréstimos"],
   }
-  
 ];
 
